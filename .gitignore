@@ -1,0 +1,15 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Environment
+.env
+.env.*
